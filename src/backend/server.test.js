@@ -8,4 +8,7 @@ describe('backend endpoints', () => {
   it('GET /good-evening returns Good evening', async () => {
     await request(app).get('/good-evening').expect(200, 'Good evening');
   });
+  it('GET /build returns This is build 5.13', async () => {
+    await request(app).get('/build').expect(200, 'This is build 5.13');
+  });
 });
